@@ -3,6 +3,7 @@
 ## 📌 Project Overview
 This portfolio project uses a public dataset to answer one question:
 **Should the first game gate stay at level 30 or move to level 40?**
+🔗 **[View Interactive Report](https://priyanshuinsights99.github.io/cookie-cats-retention-analysis/)**
 
 - **Control:** gate_30
 - **Treatment:** gate_40
